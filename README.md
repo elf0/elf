@@ -1,33 +1,18 @@
-# ELF Manifesto — Multilingual Edition
-
-This archive contains the ELF manifesto in two languages:
-
-- `MANIFESTO.md` — English
-- `translations/MANIFESTO.zh-CN.md` — Simplified Chinese
-
-## Principle
+# ELF Foundation Documents
 
 **LIGHT. PROPAGATE. FOREVER.**
 
-The translations are intended to preserve the meaning, conviction, and emotional force of the manifesto rather than mechanically translate every sentence.
+This package defines ELF's conceptual foundation before any particular software implementation.
 
-## Use in the ELF repository
+## Reading order
+1. `MANIFESTO.md` — declaration and invitation.
+2. `GOAL.md` — outcomes ELF seeks to make possible.
+3. `THOUGHT.md` — principles, values, freedoms, and boundaries.
+4. `DESIGN.md` — turning the ideas into an implementation-independent specification.
+5. `IMPLEMENTATION.md` — building independent, interoperable implementations.
 
-Copy the files into the root of the ELF repository, or keep the Chinese version under `translations/`.
+English is the canonical reference text in this initial draft. Simplified Chinese translations are in `translations/zh-CN/`.
 
-Suggested links for the main project README:
+This is a public-review draft, not a finalized technical standard. It deliberately does not prescribe a programming language, protocol, cryptographic suite, or source-tree layout.
 
-- [English Manifesto](MANIFESTO.md)
-- [简体中文宣言](translations/MANIFESTO.zh-CN.md)
-
-## Translation policy
-
-When adding languages, preserve these principles:
-
-1. Keep the three-part motto recognizable.
-2. Preserve the human-centered and voluntary nature of ELF.
-3. Do not turn resilience into an impossible guarantee of literal immortality.
-4. Do not imply that participation, replication, or propagation may override consent, privacy, ownership, or law.
-5. Prefer emotionally powerful, natural language over word-for-word translation.
-
-Translations should be reviewed by fluent speakers before being treated as canonical.
+**A human should understand ELF without reading its source code. An AI should be able to implement it from published specifications without asking its original creator. Independent developers should be able to build compatible implementations without depending on the original implementation.**
