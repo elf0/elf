@@ -3,7 +3,6 @@
 
 //License: Public Domain
 //Author: elf
-//EMail: elf198012@gmail.com
 
 #include <string.h>
 #include "Type.h"

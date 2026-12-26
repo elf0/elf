@@ -2,7 +2,6 @@
 
 //License: Public Domain
 //Author: elf
-//EMail: elf198012@gmail.com
 
 /*
  The "elf" net is a abstract and distributed server.
