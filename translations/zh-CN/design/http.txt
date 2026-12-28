@@ -1,0 +1,29 @@
+HTTP/HTTPS：
+  HTTP/HTTPS 服务器可以成为 ELF 网络的一部分。
+节点：
+    Web 根目录必须有一个名为 "node.elf" 的文件。
+  其他所有节点都将读取它，以获取该节点的自描述信息。
+节点文件：
+  reg: "(\\w+:\\x20[^.]+\\x09)*"
+节点行：
+  "node: /node"
+  设置节点服务的 Web 路径。
+节点服务：
+  "http://xxx/node?type=https&ip=x.x.x.x&port=xx"
+文件行：
+  "file: /file"
+  设置文件服务的 Web 路径。
+文件服务：
+  "http://xxx/file/search?key=xxx"
+  "http://xxx/file/get?id=xxx&offset=xxx&size=xxx"
+    用于节点仅持有部分文件片段的情况。
+  "http://xxx/file/post"
+地图行：
+  "map: /map"
+  设置地图服务的 Web 路径。
+地图服务：
+  "http://xxx/map/search?type=hotel&location=xxx,xxx"
+  "http://xxx/map/search?key=xxx"
+  "http://xxx/map/add?type=point&name=xxx"
+
+说明：本译文忠实对应历史设计笔记，不代表这些 URL、参数、路径或协议已经成为当前规范。
