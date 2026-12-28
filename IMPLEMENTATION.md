@@ -38,3 +38,7 @@ Start independent nodes A, B, C, D. Establish a path from A through B and C. Kee
 The implementation is replaceable. Published specifications, open knowledge, and the ability to independently rebuild compatible systems are the continuity mechanism.
 
 **Build implementations that prove the ideas. Never make the ideas depend on one implementation.**
+
+## 11. Lazy chat dictionary prototype status
+
+The experimental C++17 prototype under `prototype/lazy_dictionary/` currently contains two separate components: a local partial-dictionary/message-resolution engine and a deterministic reliable-sync request tracker. The tracker models `Available`, `Unavailable`, and `Unauthorized` outcomes, partial responses, bounded retries, expiry, offline deadline pausing, and resource quotas. It is not yet connected to a real transport or cryptographic adapter. Build and test instructions are in that directory's README; the detailed contract is in draft specifications 13 and 15.

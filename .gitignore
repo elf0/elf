@@ -21,3 +21,6 @@
 *.i*86
 *.x86_64
 *.hex
+
+# Local prototype build trees
+prototype/lazy_dictionary/build/
