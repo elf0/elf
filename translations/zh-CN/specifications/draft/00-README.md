@@ -28,3 +28,4 @@
 根目录 `MANIFESTO.md` 保持逐字节不变，其 SHA-256 记录在 `MANIFESTO-SHA256.txt`。
 
 15. 15-RELIABLE-LAZY-SYNC.md — 逐条结果、部分响应、有界重试、过期和离线截止时间暂停。
+16. `16-DURABLE-DICTIONARY-STATE.md` — 缓存条目、待处理消息和活动请求元数据的版本化本地快照、原子替换、恢复及崩溃一致性限制。
