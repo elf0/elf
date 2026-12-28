@@ -12,6 +12,7 @@
 5. `IMPLEMENTATION.md` — 构建独立且可互操作的实现。
 6. `specifications/draft/00-README.md` — 当前技术草案集合，包括聊天词典惰性同步。
 7. `prototype/lazy_dictionary/` — 实验性 C++17 本地引擎和确定性测试；不是最终协议或生产级安全实现。
+8. `prototype/peer_context/` — 实验性 C++17 本地对端/会话上下文评估组件，详见 `IMPLEMENTATION-PEER-CONTEXT.md`。
 
 英文是本初始草案的规范参考文本。简体中文译文位于本目录。技术草案对应译文位于 `translations/zh-CN/specifications/draft/`，历史设计笔记对应译文位于 `translations/zh-CN/design/`。多语言维护规则见 `translations/zh-CN/DOCUMENTATION-LANGUAGES.md`。
 

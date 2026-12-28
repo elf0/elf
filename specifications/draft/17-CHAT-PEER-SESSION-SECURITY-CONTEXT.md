@@ -184,3 +184,12 @@ Credential records and private values MUST NOT be serialized into ordinary chat 
 ## 10. Open decisions
 
 Before implementation, choose the maintained PAKE profile and library, credential-record format, device-key enrollment/revocation UX, exact consent UX, per-field retention defaults, secure storage provider, and the prompt policy thresholds. Wire messages, cryptographic algorithms, and interoperable serialization remain intentionally unspecified here.
+
+
+## 11. Reference prototype refinement (v0.11)
+
+The C++17 prototype in `prototype/peer_context/` is local-only and in-memory. It keeps peer-wide and session-specific scopes separate; callers assess each scope explicitly rather than silently merging observations. Missing and expired observations are neutral. MAC, coarse location, style and habit observations require explicit opt-in or user entry.
+
+The provenance enum includes `CryptographicallyVerified`. This is not a self-authenticating label: the caller may use it only after a real cryptographic device-key verification. A device-key change recommends step-up only when both the baseline and current key observations carry this provenance. A change can still be legitimate key rotation or device replacement; it is not proof of compromise. Other metadata changes remain soft deviations and can never independently require step-up.
+
+This prototype does not implement PAKE, device enrollment, secure persistence, authenticated encryption, or key management. The existing CRC-protected durable dictionary snapshot is not suitable for storing peer-context secrets.

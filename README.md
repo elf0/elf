@@ -12,6 +12,7 @@ This package preserves ELF's conceptual foundation and adds an experimental loca
 5. `IMPLEMENTATION.md` — building independent, interoperable implementations.
 6. `specifications/draft/00-README.md` — current technical draft set, including lazy chat-dictionary synchronization.
 7. `prototype/lazy_dictionary/` — experimental C++17 local engine and deterministic tests; not a finalized protocol or production security implementation.
+8. `prototype/peer_context/` — experimental C++17 local peer/session context assessment; see `IMPLEMENTATION-PEER-CONTEXT.md`.
 
 English is the canonical reference text in this initial draft. Simplified Chinese translations are in `translations/zh-CN/`. The draft specifications are mirrored at `translations/zh-CN/specifications/draft/`, and historical design notes are mirrored at `translations/zh-CN/design/`. See `translations/zh-CN/DOCUMENTATION-LANGUAGES.md` for the language-maintenance rules.
 
