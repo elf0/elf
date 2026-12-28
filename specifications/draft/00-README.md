@@ -22,6 +22,9 @@ These documents are additive. They do not replace or edit the existing root docu
 12. `12-CHAT-LAZY-DICTIONARY-SYNC.md` — metadata-first bootstrap, demand-driven entry fetch, batched requests, generation pinning, partial materialization, cache policy, and offline recovery.
 13. `13-LAZY-DICTIONARY-ENGINE.md` — executable local C++17 prototype contract, API behavior, resource bounds, and explicit security boundary.
 14. `14-LAZY-DICTIONARY-TEST-PLAN.md` — deterministic conformance scenarios and future fault-injection/security test scope.
+15. `15-RELIABLE-LAZY-SYNC.md` — per-entry outcomes, partial responses, bounded retries, expiry, and offline deadline pausing.
+16. `16-DURABLE-DICTIONARY-STATE.md` — versioned local snapshots, atomic replacement, recovery, and crash-consistency limits.
+17. `17-CHAT-PEER-SESSION-SECURITY-CONTEXT.md` — optional peer/session passwords, local peer context, metadata limitations, and user-controlled verification prompts.
 
 ## Status and authority
 
@@ -35,3 +38,5 @@ Every draft specification in this set is paired with a same-named Simplified Chi
 
 15. [15-RELIABLE-LAZY-SYNC.md](15-RELIABLE-LAZY-SYNC.md) — Per-entry outcomes, partial responses, bounded retries, expiry, and offline deadline pausing.
 16. [16-DURABLE-DICTIONARY-STATE.md](16-DURABLE-DICTIONARY-STATE.md) — Versioned local snapshots for cache entries, pending messages, active request metadata, atomic replacement, recovery, and crash-consistency limits.
+
+17. [17-CHAT-PEER-SESSION-SECURITY-CONTEXT.md](17-CHAT-PEER-SESSION-SECURITY-CONTEXT.md) — Optional peer/session passwords, local peer context, metadata limitations, and user-controlled verification prompts.

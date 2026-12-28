@@ -20,6 +20,9 @@
 12. `12-CHAT-LAZY-DICTIONARY-SYNC.md` — 元数据优先引导、按需获取条目、批量请求、代次固定、部分物化、缓存策略和离线恢复。
 13. `13-LAZY-DICTIONARY-ENGINE.md` — 可执行的本地 C++17 原型契约、API 行为、资源上限和明确的安全边界。
 14. `14-LAZY-DICTIONARY-TEST-PLAN.md` — 确定性一致性场景以及后续故障注入/安全测试范围。
+15. `15-RELIABLE-LAZY-SYNC.md` — 逐条结果、部分响应、有界重试、过期和离线截止时间暂停。
+16. `16-DURABLE-DICTIONARY-STATE.md` — 版本化本地快照、原子替换、恢复及崩溃一致性限制。
+17. `17-CHAT-PEER-SESSION-SECURITY-CONTEXT.md` — 可选对端/会话密码、隐私友好的对端上下文、元数据局限和用户控制的验证提示。
 
 ## 状态与权威性
 
@@ -27,5 +30,3 @@
 
 根目录 `MANIFESTO.md` 保持逐字节不变，其 SHA-256 记录在 `MANIFESTO-SHA256.txt`。
 
-15. 15-RELIABLE-LAZY-SYNC.md — 逐条结果、部分响应、有界重试、过期和离线截止时间暂停。
-16. `16-DURABLE-DICTIONARY-STATE.md` — 缓存条目、待处理消息和活动请求元数据的版本化本地快照、原子替换、恢复及崩溃一致性限制。
