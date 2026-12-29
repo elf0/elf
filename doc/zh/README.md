@@ -23,4 +23,6 @@
 
 ## 最新架构记录
 
+- [v0.17 英文与中文初始词典](Architecture/v0.17/README.md) — 记录两份初始词典、清单、完整性校验和来源限制。
+
 - [v0.16 目录布局迁移](Architecture/v0.16/Directory-Layout-Migration.md) — 记录文档统一到 `doc/en/`、`doc/zh/`，以及按职责组织 `src/` 的实际迁移。

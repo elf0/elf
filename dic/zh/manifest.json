@@ -1,0 +1,24 @@
+{
+  "manifest_schema": "elf.language-dictionary-manifest/1",
+  "dictionary_id": "elf.lang.zh.bootstrap",
+  "dataset_version": "1.0.0",
+  "language_tag": "zh-Hans",
+  "script": "Hans",
+  "unit_type": "character",
+  "title": "Chinese bootstrap single-character entries",
+  "entry_file": "zh.1.txt",
+  "encoding": "UTF-8",
+  "entry_layout": "one entry per line; original order preserved",
+  "entry_count": 17660,
+  "unique_entry_count": 17660,
+  "ordering": "inherited order; frequency interpretation is unverified",
+  "frequency_status": "not_verified",
+  "corpus_provenance": "The supplied project archive does not document the original corpus or counting method.",
+  "license": "Public Domain (project-level LICENSE); upstream provenance still requires confirmation",
+  "sha256": "6eca216fefc17e29b7612c3127070a28c367f60c7fd48fa24c5a0615292d1ac2",
+  "notes": [
+    "This is a bootstrap resource, not a validated universal frequency list.",
+    "Do not compare ranks or counts with other datasets.",
+    "Do not use as a security primitive or encryption key material."
+  ]
+}

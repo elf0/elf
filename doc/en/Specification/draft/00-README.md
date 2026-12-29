@@ -40,3 +40,5 @@ Every draft specification in this set is paired with a same-named Simplified Chi
 16. [16-DURABLE-DICTIONARY-STATE.md](16-DURABLE-DICTIONARY-STATE.md) — Versioned local snapshots for cache entries, pending messages, active request metadata, atomic replacement, recovery, and crash-consistency limits.
 
 17. [17-CHAT-PEER-SESSION-SECURITY-CONTEXT.md](17-CHAT-PEER-SESSION-SECURITY-CONTEXT.md) — Optional peer/session passwords, local peer context, metadata limitations, and user-controlled verification prompts.
+
+18. [18-INITIAL-LANGUAGE-DICTIONARIES.md](18-INITIAL-LANGUAGE-DICTIONARIES.md) — documents the shipped English lexical-unit and Simplified Chinese character bootstrap datasets, manifests, provenance limits, and validation.

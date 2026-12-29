@@ -21,6 +21,7 @@ All maintained project documentation lives under `doc/en/` and `doc/zh/`. The tw
 - `src/apps/` — application entry points.
 - `src/legacy/` — preserved historical C/libuv implementation; not yet the canonical architecture.
 - `prototypes/` — experimental implementations not yet promoted to production modules.
+- `dic/` — versioned bootstrap language dictionaries (`en` and `zh`); see `dic/README.md` and `doc/en/Architecture/v0.17/`.
 - `tests/`, `examples/`, `tools/`, `assets/`, `packaging/`, `licenses/` — supporting project material.
 
 The directory structure is an ownership boundary, not a claim that every module is implemented. See `doc/en/Architecture/v0.16/` and `doc/zh/Architecture/v0.16/` for migration status.

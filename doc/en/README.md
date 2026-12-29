@@ -23,4 +23,6 @@ All document categories are kept together under this language directory rather t
 
 ## Latest architecture record
 
+- [v0.17 Initial English and Chinese Dictionaries](Architecture/v0.17/README.md) — records the two bootstrap dictionary resources, manifests, integrity validation, and provenance limitations.
+
 - [v0.16 directory layout migration](Architecture/v0.16/Directory-Layout-Migration.md) — documents the physical move to `doc/en/`, `doc/zh/`, and the responsibility-based `src/` tree.

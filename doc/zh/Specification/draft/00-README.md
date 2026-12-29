@@ -30,3 +30,4 @@
 
 根目录 `MANIFESTO.md` 保持逐字节不变，其 SHA-256 记录在 `MANIFESTO-SHA256.txt`。
 
+18. [18-INITIAL-LANGUAGE-DICTIONARIES.md](18-INITIAL-LANGUAGE-DICTIONARIES.md) — 说明随项目发布的英文词汇单元与简体中文单字初始数据集、清单、来源限制和校验方法。

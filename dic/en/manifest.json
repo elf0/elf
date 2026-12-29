@@ -1,0 +1,24 @@
+{
+  "manifest_schema": "elf.language-dictionary-manifest/1",
+  "dictionary_id": "elf.lang.en.bootstrap",
+  "dataset_version": "1.0.0",
+  "language_tag": "en",
+  "script": "Latn",
+  "unit_type": "lexical_unit",
+  "title": "English bootstrap lexical entries",
+  "entry_file": "en.1.txt",
+  "encoding": "UTF-8",
+  "entry_layout": "one entry per line; original order preserved",
+  "entry_count": 65536,
+  "unique_entry_count": 65536,
+  "ordering": "inherited order; frequency interpretation is unverified",
+  "frequency_status": "not_verified",
+  "corpus_provenance": "The supplied project archive does not document the original corpus or counting method.",
+  "license": "Public Domain (project-level LICENSE); upstream provenance still requires confirmation",
+  "sha256": "516b0838189250570ac1773c3489587bd5541e983e33cea43a67ec0db55d3382",
+  "notes": [
+    "This is a bootstrap resource, not a validated universal frequency list.",
+    "Do not compare ranks or counts with other datasets.",
+    "Do not use as a security primitive or encryption key material."
+  ]
+}
