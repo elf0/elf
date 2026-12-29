@@ -1,21 +1,26 @@
-# ELF Foundation Documents
+# ELF
 
 **LIGHT. PROPAGATE. FOREVER.**
 
-This package preserves ELF's conceptual foundation and adds an experimental local prototype without making it the canonical implementation.
+ELF is a peer-oriented communication project exploring interoperable messaging, dynamic language dictionaries, lazy synchronization, and privacy-preserving peer/session contexts.
 
-## Reading order
-1. `MANIFESTO.md` — declaration and invitation.
-2. `GOAL.md` — outcomes ELF seeks to make possible.
-3. `THOUGHT.md` — principles, values, freedoms, and boundaries.
-4. `DESIGN.md` — turning the ideas into an implementation-independent specification.
-5. `IMPLEMENTATION.md` — building independent, interoperable implementations.
-6. `specifications/draft/00-README.md` — current technical draft set, including lazy chat-dictionary synchronization.
-7. `prototype/lazy_dictionary/` — experimental C++17 local engine and deterministic tests; not a finalized protocol or production security implementation.
-8. `prototype/peer_context/` — experimental C++17 local peer/session context assessment; see `IMPLEMENTATION-PEER-CONTEXT.md`.
+## Documentation
 
-English is the canonical reference text in this initial draft. Simplified Chinese translations are in `translations/zh-CN/`. The draft specifications are mirrored at `translations/zh-CN/specifications/draft/`, and historical design notes are mirrored at `translations/zh-CN/design/`. See `translations/zh-CN/DOCUMENTATION-LANGUAGES.md` for the language-maintenance rules.
+- [English documentation](doc/en/README.md)
+- [简体中文文档](doc/zh/README.md)
 
-The specifications are public-review drafts, not a finalized technical standard. The experimental prototype does not prescribe the language or architecture of independent ELF implementations, and it does not finalize a protocol or cryptographic suite.
+All maintained project documentation lives under `doc/en/` and `doc/zh/`. The two trees use matching relative paths. English is the reference text; Chinese is its maintained translation.
 
-**A human should understand ELF without reading its source code. An AI should be able to implement it from published specifications without asking its original creator. Independent developers should be able to build compatible implementations without depending on the original implementation.**
+## Source layout
+
+- `src/core/` — platform- and GUI-independent primitives.
+- `src/services/` — peer, session, dictionary, messaging, and security services.
+- `src/interfaces/` — stable internal and public interfaces.
+- `src/adapters/` — operating-system and transport adapters.
+- `src/gui/` — native GUI backends and shared GUI contracts.
+- `src/apps/` — application entry points.
+- `src/legacy/` — preserved historical C/libuv implementation; not yet the canonical architecture.
+- `prototypes/` — experimental implementations not yet promoted to production modules.
+- `tests/`, `examples/`, `tools/`, `assets/`, `packaging/`, `licenses/` — supporting project material.
+
+The directory structure is an ownership boundary, not a claim that every module is implemented. See `doc/en/Architecture/v0.16/` and `doc/zh/Architecture/v0.16/` for migration status.
