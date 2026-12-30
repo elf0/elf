@@ -25,3 +25,26 @@ All maintained project documentation lives under `doc/en/` and `doc/zh/`. The tw
 - `tests/`, `examples/`, `tools/`, `assets/`, `packaging/`, `licenses/` — supporting project material.
 
 The directory structure is an ownership boundary, not a claim that every module is implemented. See `doc/en/Architecture/v0.16/` and `doc/zh/Architecture/v0.16/` for migration status.
+
+## Latest cumulative release
+
+- v0.19: layered dictionary record model (Word / Phrase / Sentence contract), deterministic token IDs, explicit frequency provenance, and JSONL compiler.
+- English documentation: `doc/en/Architecture/v0.19/`.
+- Chinese documentation: `doc/zh/Architecture/v0.19/`.
+- Release notes: `README-v0.19.md` and `README-v0.19.zh-CN.md`.
+
+## Latest cumulative release: v0.20
+
+The v0.20 frequency engine counts occurrences only from caller-supplied corpora and records corpus provenance. See `README-v0.20.md` and `README-v0.20.zh-CN.md`.
+
+## Latest cumulative release: v0.21
+
+Dictionary Index and Search adds hash, prefix and trie indexes with incremental in-memory updates and checksummed JSON persistence. See `README-v0.21.md` and `README-v0.21.zh-CN.md`.
+
+## Latest cumulative release: v0.22
+
+Dynamic peer/session dictionary spaces and revisioned lazy synchronization are documented in `README-v0.22.md` and `README-v0.22.zh-CN.md`.
+
+## Latest cumulative release: v0.23
+
+See `README-v0.23.md` and `README-v0.23.zh-CN.md` for encrypted lazy dictionary synchronization.

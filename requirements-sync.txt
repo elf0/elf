@@ -1,0 +1,2 @@
+# Optional dependency for AES-256-GCM dictionary sync envelopes
+cryptography>=42.0

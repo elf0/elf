@@ -1,0 +1,24 @@
+{
+  "manifest_schema": "elf.language-dictionary-manifest/1",
+  "dictionary_id": "elf.lang.en.phrase.bootstrap",
+  "dataset_version": "1.0.0",
+  "language_tag": "en",
+  "script": "Latn",
+  "unit_type": "phrase",
+  "title": "English bootstrap phrase entries",
+  "entry_file": "en_phrase.1.txt",
+  "encoding": "UTF-8",
+  "entry_layout": "one phrase per line; curated order; no frequency rank implied",
+  "entry_count": 41,
+  "unique_entry_count": 41,
+  "ordering": "curated starter order; not frequency-ranked",
+  "frequency_status": "not_applicable",
+  "corpus_provenance": "Curated starter phrases for format and integration testing; not corpus-derived.",
+  "license": "Project Public Domain declaration; individual phrase provenance not independently verified",
+  "sha256": "ce7051fbb77aa5ef570f445e8f59669af87d13b9c2c64a7c3efbf60fc09c3d2c",
+  "notes": [
+    "Bootstrap phrase inventory, not a comprehensive lexicon.",
+    "No frequency ranking or corpus coverage is claimed.",
+    "Not a security primitive or encryption key material."
+  ]
+}

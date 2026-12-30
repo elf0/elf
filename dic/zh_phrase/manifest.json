@@ -1,0 +1,24 @@
+{
+  "manifest_schema": "elf.language-dictionary-manifest/1",
+  "dictionary_id": "elf.lang.zh-Hans.phrase.bootstrap",
+  "dataset_version": "1.0.0",
+  "language_tag": "zh-Hans",
+  "script": "Hans",
+  "unit_type": "phrase",
+  "title": "简体中文初始短语词条",
+  "entry_file": "zh_phrase.1.txt",
+  "encoding": "UTF-8",
+  "entry_layout": "one phrase per line; curated order; no frequency rank implied",
+  "entry_count": 51,
+  "unique_entry_count": 51,
+  "ordering": "curated starter order; not frequency-ranked",
+  "frequency_status": "not_applicable",
+  "corpus_provenance": "用于格式与集成测试的人工整理短语；并非从语料统计得出。",
+  "license": "Project Public Domain declaration; individual phrase provenance not independently verified",
+  "sha256": "722de79e46a41d907086f5dd086847f99bbbd1702813a12635a5061519efc8f0",
+  "notes": [
+    "Bootstrap phrase inventory, not a comprehensive lexicon.",
+    "No frequency ranking or corpus coverage is claimed.",
+    "Not a security primitive or encryption key material."
+  ]
+}
